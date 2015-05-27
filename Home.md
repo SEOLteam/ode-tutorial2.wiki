@@ -7,6 +7,6 @@ To contribute you should first install the following dependencies:
 * nodeJS - Install [directions](https://nodejs.org/download/).
 * harp - Install [directions](http://harpjs.com/docs/environment/install).
 
-The run
-`git clone git@github.com:SEOLteam/ode-tutorial2.git`
+Then run
+`git clone https://github.com/SEOLteam/ode-tutorial2.git`
 
