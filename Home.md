@@ -4,9 +4,9 @@ All development for this project has been done on Mac OSX.
 
 To contribute you should first install the following dependencies:
 git - Install by going to the App Store and installing XCode.
-nodeJS - Install (directions)[https://nodejs.org/download/].
-harp - Install (directions)[http://harpjs.com/docs/environment/install].
+nodeJS - Install [directions](https://nodejs.org/download/).
+harp - Install [directions](http://harpjs.com/docs/environment/install).
 
 The run
-'git clone git@github.com:SEOLteam/ode-tutorial2.git'
+'git clone git@github.com:SEOLteam/ode-tutorial2.git`
 
